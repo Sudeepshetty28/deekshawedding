@@ -35,9 +35,9 @@ export default function Hero() {
         onError={hide}
       />
       <p className="blessing">{t.blessing}</p>
+  <h1 className="script">{t.bride}</h1>
+        <p className="and">{t.and}</p>
       <h1 className="script">{t.groom}</h1>
-      <p className="and">{t.and}</p>
-      <h1 className="script">{t.bride}</h1>
        <p className="date">{t.dateText}</p>
       <p className="at">
         <i>{t.at}</i>&nbsp;&nbsp;{t.venue}

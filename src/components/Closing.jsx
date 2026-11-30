@@ -5,14 +5,14 @@ const TEXT = {
     small: "With joy in our hearts, we await",
     script: "your presence and blessings",
     title: "Shubhamastu",
-    names: "Sainik & Deeksha",
+    names: "Deeksha & Sainik",
     families: "and their families",
   },
   kn: {
     small: "ಹರ್ಷಭರಿತ ಹೃದಯದಿಂದ ನಾವು ಕಾಯುತ್ತಿದ್ದೇವೆ",
     script: "ನಿಮ್ಮ ಉಪಸ್ಥಿತಿ ಮತ್ತು ಆಶೀರ್ವಾದಕ್ಕಾಗಿ",
     title: "ಶುಭಮಸ್ತು",
-    names: "ಸೈನಿಕ್ ಮತ್ತು ದೀಕ್ಷಾ",
+    names: "ದೀಕ್ಷಾ ಮತ್ತು ಸೈನಿಕ್",
     families: "ಹಾಗೂ ಅವರ ಕುಟುಂಬದವರು",
   },
 };
