@@ -20,7 +20,8 @@ const TEXT = {
 };
 
 export default function Closing() {
-  const t = TEXT[useLang().lang];
+const { lang } = useLang();
+const t = TEXT[lang];
   const hide = (e) => (e.currentTarget.style.display = "none");
 
   return (
@@ -42,13 +43,20 @@ export default function Closing() {
       </section>
 
       <footer className="closing-credit">
-        <p className="credit-label">A CREATION BY</p>
-        <h3>Sudeep Shetty</h3>
-        <p className="credit-role">
-          Web Developer | Creative Developer
-        </p>
-        <div className="credit-line"></div>
-      </footer>
+  <p className={`credit-label ${lang === "en" ? "credit-en" : ""}`}>
+    A CREATION BY
+  </p>
+
+  <h3 className={lang === "en" ? "credit-en" : ""}>
+    Sudeep Shetty
+  </h3>
+
+  <p className={`credit-role ${lang === "en" ? "credit-en" : ""}`}>
+    Web Developer | Creative Developer
+  </p>
+
+  <div className="credit-line"></div>
+</footer>
     </>
   );
 }

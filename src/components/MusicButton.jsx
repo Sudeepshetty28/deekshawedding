@@ -15,10 +15,7 @@ export default function MusicButton() {
 
     const observer = new IntersectionObserver(
       ([entry]) => {
-        if (entry.isIntersecting) {
-          setShowHint(false);
-          observer.disconnect();
-        }
+        setShowHint(!entry.isIntersecting);
       },
       { threshold: 0.1 }
     );
